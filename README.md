@@ -1,131 +1,123 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:0ea5e9&height=90&section=header&text=&fontColor=ffffff&fontSize=42" alt="Profile banner" />
-</div>
 
-<br />
+```
+██╗   ██╗ █████╗ ███████╗██╗  ██╗
+╚██╗ ██╔╝██╔══██╗██╔════╝██║  ██║
+ ╚████╔╝ ███████║███████╗███████║
+  ╚██╔═╝ ██╔══██║╚════██║██╔══██║
+   ██║   ██║  ██║███████║██║  ██║
+   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
+```
 
-<div align="center">
+### `whoami` → CS student · Open-source contributor · Builder of [intCP](https://intcp.online)
 
-# Yash
-**CS student building security-focused software and practical learning systems**
-
-<a href="https://github.com/Yash200531">
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/Yash200531?style=flat" />
-</a>
-<a href="mailto:deewayyash@gmail.com">
-  <img alt="Email" src="https://img.shields.io/badge/Email-deewayyash%40gmail.com-8a2be2?style=flat" />
-</a>
-<img alt="Focus Cybersecurity" src="https://img.shields.io/badge/Focus-Cybersecurity-0f172a?style=flat" />
-<img alt="Focus ML" src="https://img.shields.io/badge/Focus-ML--Assisted%20Analysis-1f2937?style=flat" />
-<img alt="Focus Systems" src="https://img.shields.io/badge/Focus-Systems%20Programming-0b4f6c?style=flat" />
+![GitHub followers](https://img.shields.io/github/followers/Yash200531?style=flat-square&color=38bdf8)
+![Merged PRs](https://img.shields.io/badge/merged%20PRs-10%2B-22c55e?style=flat-square)
+![Focus](https://img.shields.io/badge/focus-cybersecurity%20·%20python%20·%20OSS-0f172a?style=flat-square)
 
 </div>
 
-<div align="center">
-  About • Skills • Projects • Vision • Contact
-</div>
+```
+┌─[yash@github]─[~]
+└─$ cat about.txt
+```
+
+> First-year CS student focused on **cybersecurity automation**, **ML-assisted analysis**, and **clean Python backends**. I build small, complete systems — documented, tested, and easy to run.
+>
+> Currently: contributing to open source daily, building [intCP](https://intcp.online), and going deeper on systems + security.
 
 ---
 
-## About
+```
+┌─[yash@github]─[~/open-source]
+└─$ git log --merged --oneline
+```
 
-<img align="right" alt="Coding in focus" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" loading="lazy" />
+| Merged | Repo | What |
+|---|---|---|
+| [#321](https://github.com/reillywalter/win-dev-doctor/pull/321) · [#320](https://github.com/reillywalter/win-dev-doctor/pull/320) | win-dev-doctor | Windows Terminal + pip-config checks |
+| [#406](https://github.com/oscarbol09/jvm-mcp/pull/406) · [#390](https://github.com/oscarbol09/jvm-mcp/pull/390) | jvm-mcp | Installer fix + symlink bound |
+| [#178](https://github.com/yuvrajtiwary-bitmesraece/earlybird/pull/178) · [#164](https://github.com/yuvrajtiwary-bitmesraece/earlybird/pull/164) · [#163](https://github.com/yuvrajtiwary-bitmesraece/earlybird/pull/163) · [#81](https://github.com/yuvrajtiwary-bitmesraece/earlybird/pull/81) | EarlyBird | Tests + company-name + Mockito agent |
+| [#1489](https://github.com/apache/flink-agents/pull/1489) | Flink Agents | Cross-language test-jar lookup |
+| [#111184](https://github.com/firstcontributions/first-contributions/pull/111184) | first-contributions | Contributor list |
 
-I’m a first-year Computer Science student focused on **cybersecurity automation**, **ML-assisted threat analysis**, and **systems programming in C**. I build small, complete systems with clear documentation and reproducible setups.
-
-Current focus:
-- Security tooling and threat intelligence pipelines
-- Clean backend APIs in Python
-- Core CS fundamentals in C and C++
+**Now:** win-dev-doctor #213 + #180 (combined README PR) · verdict #38 · Fluss #3038
 
 ---
 
-## Skills
+```
+┌─[yash@github]─[~/projects]
+└─$ ls -1 featured/
+```
 
-<img align="right" alt="Systems terminal" width="300" src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" loading="lazy" />
+### ◆ [intCP](https://intcp.online) — my main build
+Coding practice platform — multiple views per problem, collaborative work, better approaches, animated logic. *Python · TypeScript · [repo](https://github.com/Yash200531/intCP)*
 
-**Languages:** C, C++, Python, TypeScript, JavaScript, HTML, CSS
+### ◆ [CyberSentryAI](https://github.com/Yash200531/CyberSentryAI)
+AI-assisted threat detection — FastAPI backend, structured logging, modular engines for text / URL / image / email scanning.
 
-**Backend & APIs:** FastAPI, Flask, SQLAlchemy
+### ◆ [C-Programming-Learning](https://github.com/Yash200531/C-Programming-Learning)
+Structured C path — exercises, labs, and small projects with Windows build instructions.
 
-**ML/Data:** scikit-learn, NumPy
+---
 
-**Tooling:** Git, VS Code
+```
+┌─[yash@github]─[~/skills]
+└─$ cat skills.txt
+```
 
-<br />
+```
+languages   C · C++ · Python · Java · TypeScript · JavaScript
+backend     FastAPI · Flask · SQLAlchemy
+data/ml     scikit-learn · NumPy · SQL
+tooling     Git · GitHub Actions · VS Code · pytest · Ruff
+```
 
 <p>
-  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" />
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-  <img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
-  <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
 ---
 
-## Selected Projects
-
-<img align="right" alt="Cybersecurity grid" width="320" src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" loading="lazy" />
-
-### CyberSentryAI
-AI-assisted threat detection with Red-Team analysis and Cyber DNA fingerprinting. Unified FastAPI backend with structured logging and modular engines for text, URL, image, and email scanning.
-
-- Repo: https://github.com/Yash200531/CyberSentryAI
-
-### C-Programming-Learning
-Structured C learning path with exercises, lab work, and small projects. Includes documented scenarios, algorithms, and build instructions for Windows.
-
-- Repo: https://github.com/Yash200531/C-Programming-Learning
-
-### Just-a-Freak
-A minimal HTML/CSS creative project focused on layout and aesthetics. Simple, experimental, and evolving.
-
-- Repo: https://github.com/Yash200531/Just-a-Freak
-
----
-
-## Activity
-
-| GitHub Stats | Top Languages |
-| --- | --- |
-| <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Yash200531&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" /> | <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash200531&layout=compact&hide_border=true&theme=tokyonight" /> |
+```
+┌─[yash@github]─[~/stats]
+└─$ ./stats.sh --live
+```
 
 <div align="center">
-  <img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Yash200531&bg_color=0f172a&color=93c5fd&line=38bdf8&point=22d3ee&hide_border=true" />
-</div>
-
-<div align="center">
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Yash200531/Yash200531/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Yash200531&show_icons=true&hide_border=true&theme=tokyonight" />
+  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash200531&layout=compact&hide_border=true&theme=tokyonight" />
+  <img alt="Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Yash200531&bg_color=0f172a&color=93c5fd&line=38bdf8&point=22d3ee&hide_border=true" />
 </div>
 
 ---
 
-## Vision
+```
+┌─[yash@github]─[~/contact]
+└─$ echo $STATUS
+```
 
-<img align="right" alt="AI visualization" width="300" src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" loading="lazy" />
+```
+STATUS: open to open-source collabs, hackathons, and interesting builds
+MAIL:   deewayyash@gmail.com
+GH:     github.com/Yash200531
+WEB:    intcp.online
+```
 
-Build security tools that are practical, understandable, and easy to deploy. I’m aiming to blend strong CS fundamentals with applied AI to ship real-world defensive systems.
+<div align="center">
 
----
+```
+  .-\"\"\"\"\"\"-.
+ /  .---.  \
+|  ( o o )  |   stay curious, ship small, test everything
+ \  '---'  /
+  '-.....--'
+```
 
-## Contact
-
-- Email: deewayyash@gmail.com
-- GitHub: https://github.com/Yash200531
-
-<br />
-
-<a href="mailto:deewayyash@gmail.com">
-  <img alt="Email" src="https://img.shields.io/badge/Email-deewayyash%40gmail.com-8a2be2?style=flat" />
-</a>
-<a href="https://github.com/Yash200531">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-Yash200531-111827?style=flat&logo=github&logoColor=white" />
-</a>
+</div>
