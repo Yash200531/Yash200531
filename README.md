@@ -22,7 +22,7 @@
 └─$ cat about.txt
 ```
 
-> Second-year CS student focused on **cybersecurity automation**, **ML-assisted analysis**, and **clean Python backends**. I build small, complete systems — documented, tested, and easy to run.
+> Second-year CS student focused on **cybersecurity automation**, **ML-assisted analysis**, and **clean Python and Java/Spring Boot backends**. I build small, complete systems — documented, tested, and easy to run.
 >
 > Currently: contributing to open source daily, building [intCP](https://intcp.online), and going deeper on systems + security.
 
